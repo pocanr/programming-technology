@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Domain.Base/Domain.Base.csproj" />
+    <ProjectReference Include="../Domain.ValueObjects/Domain.ValueObjects.csproj" />
+  </ItemGroup>
+</Project>
